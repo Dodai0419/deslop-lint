@@ -1,0 +1,1 @@
+{"name": "deslop-lint", "plugins": [{"name": "deslop-lint", "source": {"source": "local", "path": "./"}, "category": "Coding"}]}

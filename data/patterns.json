@@ -1,0 +1,176 @@
+{
+  "version": "1.0.0",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing",
+    "https://www.pangram.com/blog/comprehensive-guide-to-spotting-ai-writing-patterns"
+  ],
+  "categories": {
+    "negative_parallelisms": {
+      "severity": "hard",
+      "why": "Wikipedia Signs of AI writing (Negative parallelisms) and Pangram phrasing patterns: classic LLM rhetorical crutch; state the point directly.",
+      "patterns": [
+        "\\bit['’]?s not (?:just )?[^.!?\n]{2,60}[,;—:-]\\s*it['’]?s\\b",
+        "\\bnot (?:just|merely|simply) [^.!?\n]{2,50},?\\s*but (?:also )?",
+        "\\bnot only [^.!?\n]{2,60}\\bbut also\\b",
+        "\\bit['’]?s not about [^.!?\n]{2,50}[,;—:-]?\\s*it['’]?s about\\b",
+        "\\bless about [^.!?\n]{2,40},?\\s*(?:and )?more about\\b"
+      ]
+    },
+    "copulative_avoidance": {
+      "severity": "hard",
+      "why": "Wikipedia Signs of AI writing (Avoidance of basic copulatives): LLMs dodge plain 'is'/'are'/'has' with inflated verbs.",
+      "patterns": [
+        "\\bserves as (?:a|an|the)\\b",
+        "\\bstands as (?:a|an|the)\\b",
+        "\\bacts as (?:a|an|the)\\b",
+        "\\brepresents a (?:major|key|significant|pivotal|crucial|fundamental)\\b",
+        "\\bmarks a (?:major|key|significant|pivotal|crucial|turning)\\b",
+        "\\bboasts (?:a|an|over|more than)\\b"
+      ]
+    },
+    "superficial_ing_tails": {
+      "severity": "hard",
+      "why": "Wikipedia Signs of AI writing (Superficial analyses): tacked-on participial commentary phrases asserting unearned significance.",
+      "patterns": [
+        ",\\s*(?:highlighting|underscoring|emphasizing|illustrating|demonstrating|showcasing|reflecting|symbolizing|signaling|reinforcing)\\s+(?:the|its|their|a|an|how)\\b",
+        ",\\s*(?:paving the way for|setting the stage for|laying the foundation for|opening the door to)\\b",
+        ",\\s*(?:fostering|cultivating|driving|enabling|empowering|ensuring)\\s+(?:a|an|the|greater|deeper|broader)\\b"
+      ]
+    },
+    "puffery_and_legacy": {
+      "severity": "hard",
+      "why": "Wikipedia Signs of AI writing (Undue emphasis on significance/legacy) and Pangram phrases: inflated significance claims.",
+      "patterns": [
+        "\\bin today['’]?s (?:fast-paced|rapidly evolving|ever-changing|digital|modern|ai) (?:world|landscape|era|age|economy)\\b",
+        "\\b(?:is|stands as|serves as) a testament to\\b",
+        "\\bgame[- ]changer\\b",
+        "\\brevolutioniz(?:e|es|ed|ing)\\b",
+        "\\bparadigm shift\\b",
+        "\\bunlock(?:s|ed|ing)? (?:the |your )?(?:full |true )?(?:potential|power|value|future)\\b",
+        "\\breshap(?:e|es|ed|ing) the (?:landscape|industry|future|way)\\b",
+        "\\bleav(?:e|es|ing) an indelible mark\\b",
+        "\\bforever chang(?:e|ed|ing) the way\\b",
+        "\\bthis changes everything\\b",
+        "\\bfor generations to come\\b"
+      ]
+    },
+    "chatbot_artifacts": {
+      "severity": "hard",
+      "why": "Wikipedia Signs of AI writing (Collaborative communication & section summaries) and Pangram phrases.",
+      "patterns": [
+        "\\blet['’]?s (?:dive|delve) (?:right )?in(?:to)?\\b",
+        "\\bhere['’]?s the thing\\b",
+        "\\bthink about it\\b",
+        "\\blet that sink in\\b",
+        "\\b(?:it['’]?s|it is) (?:important|worth|crucial|essential) to note(?: that)?\\b",
+        "\\bin (?:conclusion|summary),\\b",
+        "\\bto sum(?:marize| up),\\b",
+        "\\boverall,? (?:this|it|the)\\b",
+        "\\bhope this helps\\b",
+        "\\bi hope this (?:email |message |post )?finds you well\\b",
+        "\\bas an ai(?: language model)?\\b",
+        "\\bthe best part\\?",
+        "\\bhere['’]?s the kicker\\b",
+        "\\bspoiler alert\\s*:",
+        "\\bstop scrolling\\b",
+        "\\bdespite these challenges\\b",
+        "\\bchallenges and future prospects\\b"
+      ]
+    },
+    "vague_attributions": {
+      "severity": "hard",
+      "why": "Wikipedia Signs of AI writing (Vague attributions and overgeneralization): fake consensus framing.",
+      "patterns": [
+        "\\bmost people (?:don['’]?t realize|miss|get .+ wrong|fail to|think|believe|are sleeping on)\\b",
+        "\\b(?:many|some) experts (?:say|argue|believe|note|suggest)\\b",
+        "\\bindustry (?:observers|insiders|leaders) (?:note|say|agree|point out)\\b",
+        "\\bwhat nobody is talking about\\b",
+        "\\bnobody['’]?s talking about this\\b"
+      ]
+    },
+    "stiff_connectors": {
+      "severity": "hard",
+      "why": "Pangram adverbs/phrases and Wikipedia language tells: formal essay connectors rarely used in direct human writing.",
+      "patterns": [
+        "(?:^|[.!?]\\s+|\\n)(?:however|furthermore|moreover|additionally|nevertheless|nonetheless|consequently|subsequently|ultimately),\\s",
+        "\\bthat said,\\b",
+        "\\bthat being said,\\b"
+      ]
+    },
+    "pangram_ai_vocabulary": {
+      "severity": "hard",
+      "why": "High-frequency AI-overrepresented words documented in Pangram's Comprehensive Guide to Spotting AI Writing Patterns and Wikipedia WP:AISIGNS.",
+      "patterns": [
+        "\\bdelv(?:e|es|ed|ing)\\b",
+        "\\btapestr(?:y|ies)\\b",
+        "\\bmultifaceted\\b",
+        "\\bintricat(?:e|ely)\\b",
+        "\\bmeticulous(?:ly)?\\b",
+        "\\bseamless(?:ly)?\\b",
+        "\\brobust(?:ness)?\\b",
+        "\\bgroundbreaking\\b",
+        "\\btransformative\\b",
+        "\\bunleash(?:es|ed|ing)?\\b",
+        "\\belucidat(?:e|es|ed|ing|ive)\\b",
+        "\\breverberat(?:e|es|ed|ing)\\b",
+        "\\binterplay\\b",
+        "\\bentwin(?:e|ed|ing)\\b",
+        "\\bintertwin(?:e|ed|ing)\\b",
+        "\\bembark(?:s|ed|ing)? on\\b",
+        "\\bempower(?:s|ed|ing)?\\b",
+        "\\belevat(?:e|es|ed|ing)\\b",
+        "\\bpivotal\\b",
+        "\\bindelibl[ey]\\b",
+        "\\bpoignant(?:ly)?\\b",
+        "\\btimeless(?:ness|ly)?\\b",
+        "\\btireless(?:ly)?\\b",
+        "\\bvibrant(?:ly)?\\b",
+        "\\bwhims(?:y|ical)\\b",
+        "\\benigmatic\\b",
+        "\\bcommendable\\b",
+        "\\binvaluable\\b",
+        "\\bexemplif(?:y|ies|ied|ying)\\b",
+        "\\bunderscor(?:e|es|ed|ing)\\b",
+        "\\bunderpin(?:s|ned|ning)?\\b",
+        "\\btranscend(?:s|ed|ing|ence|ent)?\\b",
+        "\\breimagin(?:e|es|ed|ing)\\b",
+        "\\brevitaliz(?:e|es|ed|ing)\\b",
+        "\\bpacks a punch\\b",
+        "\\bin a world where\\b"
+      ]
+    },
+    "pangram_soft_vocabulary": {
+      "severity": "soft",
+      "why": "Pangram overrepresented words that can occasionally be legitimate but signal AI when clustered.",
+      "patterns": [
+        "\\bleverag(?:e|es|ed|ing)\\b",
+        "\\bharness(?:es|ed|ing)?\\b",
+        "\\bnavigat(?:e|es|ed|ing)\\b",
+        "\\bfoster(?:s|ed|ing)?\\b",
+        "\\bshowcas(?:e|es|ed|ing)\\b",
+        "\\blandscape\\b",
+        "\\bcrucial\\b",
+        "\\bnuanced\\b",
+        "\\bcraft(?:ed|ing)\\b",
+        "\\bcurat(?:ed|ing)\\b",
+        "\\bresonat(?:e|es|ed|ing)\\b",
+        "\\brealm\\b",
+        "\\bbeacon\\b",
+        "\\bjourney\\b",
+        "\\bholistic\\b",
+        "\\bsynerg(?:y|ies)\\b",
+        "\\bunlock(?:s|ed|ing)?\\b",
+        "\\bprofound(?:ly)?\\b",
+        "\\brelentless(?:ly)?\\b",
+        "\\bunravel(?:s|ed|ing)?\\b"
+      ]
+    },
+    "rule_of_three_triads": {
+      "severity": "soft",
+      "why": "Wikipedia Signs of AI writing (Rule of three): LLMs reflexively group adjectives and nouns into triplets.",
+      "patterns": [
+        "\\b(?:fast|quick|simple|clean|clear|smart|modern|powerful|flexible|scalable|reliable|efficient|effective|seamless|robust|intuitive|actionable|practical|dynamic|creative|authentic|valuable|innovative|transparent|secure|accurate|consistent|effortless),\\s+(?:fast|quick|simple|clean|clear|smart|modern|powerful|flexible|scalable|reliable|efficient|effective|seamless|robust|intuitive|actionable|practical|dynamic|creative|authentic|valuable|innovative|transparent|secure|accurate|consistent|effortless),?\\s+and\\s+(?:fast|quick|simple|clean|clear|smart|modern|powerful|flexible|scalable|reliable|efficient|effective|seamless|robust|intuitive|actionable|practical|dynamic|creative|authentic|valuable|innovative|transparent|secure|accurate|consistent|effortless)\\b"
+      ]
+    }
+  }
+}

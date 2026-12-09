@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="583" viewBox="0 0 1100 583">
+<rect width="1100" height="583" rx="10" fill="#0d1117"/>
+<line x1="550" y1="10" x2="550" y2="573" stroke="#30363d"/>
+<text x="18" y="30" fill="#ff7b72" font-family="Consolas,Menlo,monospace" font-size="15">BEFORE: launch-post.md (exit 1)</text>
+<text x="568" y="30" fill="#7ee787" font-family="Consolas,Menlo,monospace" font-size="15">AFTER: launch-post-fixed.md (exit 0)</text>
+<text x="18" y="62" fill="#c9d1d9" font-family="Consolas,Menlo,monospace" font-size="12.5" xml:space="preserve"># We shipped search</text>
+<text x="568" y="62" fill="#c9d1d9" font-family="Consolas,Menlo,monospace" font-size="12.5" xml:space="preserve"># We shipped search</text>
+<text x="18" y="81" fill="#c9d1d9" font-family="Consolas,Menlo,monospace" font-size="12.5" xml:space="preserve"></text>
+<text x="568" y="81" fill="#c9d1d9" font-family="Consolas,Menlo,monospace" font-size="12.5" xml:space="preserve"></text>
+<text x="18" y="100" fill="#c9d1d9" font-family="Consolas,Menlo,monospace" font-size="12.5" xml:space="preserve">In today&#x27;s fast-paced digital world, search is not just a feat</text>
+<text x="568" y="100" fill="#c9d1d9" font-family="Consolas,Menlo,monospace" font-size="12.5" xml:space="preserve">Search was the slowest page we had. Now it is one of the faste</text>
+<text x="18" y="119" fill="#c9d1d9" font-family="Consolas,Menlo,monospace" font-size="12.5" xml:space="preserve">Let&#x27;s dive in.</text>
+<text x="568" y="119" fill="#c9d1d9" font-family="Consolas,Menlo,monospace" font-size="12.5" xml:space="preserve"></text>
+<text x="18" y="138" fill="#c9d1d9" font-family="Consolas,Menlo,monospace" font-size="12.5" xml:space="preserve"></text>
+<text x="568" y="138" fill="#c9d1d9" font-family="Consolas,Menlo,monospace" font-size="12.5" xml:space="preserve">The new index took the team six weeks, and it shows.</text>
+<text x="18" y="157" fill="#c9d1d9" font-family="Consolas,Menlo,monospace" font-size="12.5" xml:space="preserve">Our new index serves as a testament to the team&#x27;s meticulous w</text>
+<text x="568" y="157" fill="#c9d1d9" font-family="Consolas,Menlo,monospace" font-size="12.5" xml:space="preserve">Queries now return in 40 ms. Results are cached at the edge.</text>
+<text x="18" y="176" fill="#c9d1d9" font-family="Consolas,Menlo,monospace" font-size="12.5" xml:space="preserve">It&#x27;s important to note that queries now return in 40 ms; resul</text>
+<text x="568" y="176" fill="#c9d1d9" font-family="Consolas,Menlo,monospace" font-size="12.5" xml:space="preserve">Ranking also uses click data and the feedback button, and we f</text>
+<text x="18" y="195" fill="#c9d1d9" font-family="Consolas,Menlo,monospace" font-size="12.5" xml:space="preserve">Furthermore, the new ranking leverages click data, harnesses u</text>
+<text x="568" y="195" fill="#c9d1d9" font-family="Consolas,Menlo,monospace" font-size="12.5" xml:space="preserve"></text>
+<text x="18" y="214" fill="#c9d1d9" font-family="Consolas,Menlo,monospace" font-size="12.5" xml:space="preserve"></text>
+<text x="568" y="214" fill="#c9d1d9" font-family="Consolas,Menlo,monospace" font-size="12.5" xml:space="preserve">```js</text>
+<text x="18" y="233" fill="#c9d1d9" font-family="Consolas,Menlo,monospace" font-size="12.5" xml:space="preserve">```js</text>
+<text x="568" y="233" fill="#c9d1d9" font-family="Consolas,Menlo,monospace" font-size="12.5" xml:space="preserve">// code blocks are ignored: delve, tapestry, robust</text>
+<text x="18" y="252" fill="#c9d1d9" font-family="Consolas,Menlo,monospace" font-size="12.5" xml:space="preserve">// code blocks are ignored: delve, tapestry, robust</text>
+<text x="568" y="252" fill="#c9d1d9" font-family="Consolas,Menlo,monospace" font-size="12.5" xml:space="preserve">```</text>
+<text x="18" y="271" fill="#c9d1d9" font-family="Consolas,Menlo,monospace" font-size="12.5" xml:space="preserve">```</text>
+<text x="568" y="271" fill="#c9d1d9" font-family="Consolas,Menlo,monospace" font-size="12.5" xml:space="preserve"></text>
+<text x="18" y="290" fill="#c9d1d9" font-family="Consolas,Menlo,monospace" font-size="12.5" xml:space="preserve"></text>
+<text x="568" y="290" fill="#7ee787" font-family="Consolas,Menlo,monospace" font-size="12.5" xml:space="preserve">anti-slop: PASS · 0 hard · 0 soft · avg 8.0w/sentence (sd 3.9w</text>
+<text x="18" y="309" fill="#ff7b72" font-family="Consolas,Menlo,monospace" font-size="12.5" xml:space="preserve">anti-slop: FAIL · 9 hard · 4 soft · avg 11.2w/sentence (sd 5.8</text>
+<text x="568" y="309" fill="#000" font-family="Consolas,Menlo,monospace" font-size="12.5" xml:space="preserve"></text>
+<text x="18" y="328" fill="#ffa657" font-family="Consolas,Menlo,monospace" font-size="12.5" xml:space="preserve">[HARD] L3 (negative_parallelisms): not just a feature, but</text>
+<text x="568" y="328" fill="#000" font-family="Consolas,Menlo,monospace" font-size="12.5" xml:space="preserve"></text>
+<text x="18" y="347" fill="#ffa657" font-family="Consolas,Menlo,monospace" font-size="12.5" xml:space="preserve">[HARD] L6 (copulative_avoidance): serves as a</text>
+<text x="568" y="347" fill="#000" font-family="Consolas,Menlo,monospace" font-size="12.5" xml:space="preserve"></text>
+<text x="18" y="366" fill="#ffa657" font-family="Consolas,Menlo,monospace" font-size="12.5" xml:space="preserve">[HARD] L6 (puffery_and_legacy): serves as a testament to</text>
+<text x="568" y="366" fill="#000" font-family="Consolas,Menlo,monospace" font-size="12.5" xml:space="preserve"></text>
+<text x="18" y="385" fill="#ffa657" font-family="Consolas,Menlo,monospace" font-size="12.5" xml:space="preserve">[HARD] L4 (chatbot_artifacts): Let&#x27;s dive in</text>
+<text x="568" y="385" fill="#000" font-family="Consolas,Menlo,monospace" font-size="12.5" xml:space="preserve"></text>
+<text x="18" y="404" fill="#ffa657" font-family="Consolas,Menlo,monospace" font-size="12.5" xml:space="preserve">[HARD] L7 (chatbot_artifacts): It&#x27;s important to note that</text>
+<text x="568" y="404" fill="#000" font-family="Consolas,Menlo,monospace" font-size="12.5" xml:space="preserve"></text>
+<text x="18" y="423" fill="#ffa657" font-family="Consolas,Menlo,monospace" font-size="12.5" xml:space="preserve">[HARD] L8 (stiff_connectors): Furthermore,</text>
+<text x="568" y="423" fill="#000" font-family="Consolas,Menlo,monospace" font-size="12.5" xml:space="preserve"></text>
+<text x="18" y="442" fill="#ffa657" font-family="Consolas,Menlo,monospace" font-size="12.5" xml:space="preserve">[HARD] L6 (pangram_ai_vocabulary): meticulous</text>
+<text x="568" y="442" fill="#000" font-family="Consolas,Menlo,monospace" font-size="12.5" xml:space="preserve"></text>
+<text x="18" y="461" fill="#ffa657" font-family="Consolas,Menlo,monospace" font-size="12.5" xml:space="preserve">[HARD] DOC (em_dash_overuse): 1 em dash(es) (14.9/1k words)</text>
+<text x="568" y="461" fill="#000" font-family="Consolas,Menlo,monospace" font-size="12.5" xml:space="preserve"></text>
+<text x="18" y="480" fill="#ffa657" font-family="Consolas,Menlo,monospace" font-size="12.5" xml:space="preserve">[HARD] DOC (ai_vocab_cluster): leverages, harnesses, navigates</text>
+<text x="568" y="480" fill="#000" font-family="Consolas,Menlo,monospace" font-size="12.5" xml:space="preserve"></text>
+<text x="18" y="499" fill="#d2a8ff" font-family="Consolas,Menlo,monospace" font-size="12.5" xml:space="preserve">[SOFT] L8 (pangram_soft_vocabulary): leverages</text>
+<text x="568" y="499" fill="#000" font-family="Consolas,Menlo,monospace" font-size="12.5" xml:space="preserve"></text>
+<text x="18" y="518" fill="#d2a8ff" font-family="Consolas,Menlo,monospace" font-size="12.5" xml:space="preserve">[SOFT] L8 (pangram_soft_vocabulary): harnesses</text>
+<text x="568" y="518" fill="#000" font-family="Consolas,Menlo,monospace" font-size="12.5" xml:space="preserve"></text>
+<text x="18" y="537" fill="#d2a8ff" font-family="Consolas,Menlo,monospace" font-size="12.5" xml:space="preserve">[SOFT] L8 (pangram_soft_vocabulary): navigates</text>
+<text x="568" y="537" fill="#000" font-family="Consolas,Menlo,monospace" font-size="12.5" xml:space="preserve"></text>
+<text x="18" y="556" fill="#d2a8ff" font-family="Consolas,Menlo,monospace" font-size="12.5" xml:space="preserve">[SOFT] DOC (semicolon_tell): 1 semicolon(s)</text>
+<text x="568" y="556" fill="#000" font-family="Consolas,Menlo,monospace" font-size="12.5" xml:space="preserve"></text>
+</svg>

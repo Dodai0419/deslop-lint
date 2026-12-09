@@ -1,0 +1,5 @@
+{"name": "deslop-lint", "version": "0.1.0", "description": "Fail CI when AI-writing tells land in your docs or site copy: 117 checks from two anti-slop projects, one Python file.", "author": {"name": "Dodai0419"},
+ "repository": "https://github.com/Dodai0419/deslop-lint", "license": "MIT",
+ "keywords": ["anti-slop", "ai-writing", "linter", "copywriting", "agent-skills"], "skills": "./skills/",
+ "interface": {"displayName": "deslop-lint", "shortDescription": "Find AI-writing tells in docs and UI copy", "category": "Coding",
+  "defaultPrompt": ["Lint the docs/ folder and the landing page for AI-writing tells and fix every hard hit"]}}

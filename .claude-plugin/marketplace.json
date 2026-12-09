@@ -1,0 +1,1 @@
+{"name": "deslop-lint", "owner": {"name": "Dodai0419"}, "plugins": [{"name": "deslop-lint", "source": "./", "description": "Fail CI when AI-writing tells land in your docs or site copy: 117 checks from two anti-slop projects, one Python file."}]}
