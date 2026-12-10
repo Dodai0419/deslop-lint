@@ -184,3 +184,18 @@ The copy checks were not benchmarked against unprompted's Node audit (different 
 ## License
 
 MIT. Portions copyright (c) 2026 Machina and (c) 2026 mocasus; see [NOTICE](NOTICE).
+
+
+## Part of the deslop series
+
+Five small tools that catch what AI-made work looks like, each at a different stage:
+
+| Repo | Stage | What it checks |
+|---|---|---|
+| [deslop-ui](https://github.com/Dodai0419/deslop-ui) | Built site on disk | AI-look signs and launch blockers in your `dist/` folder, line by line |
+| **deslop-lint** (this repo) | Docs and site copy in CI | 117 AI-writing checks that fail the build |
+| [deslop-zh](https://github.com/Dodai0419/deslop-zh) | Chinese drafts | AI tics per model (GPT, DeepSeek, Claude), plus proof the rewrite kept every number |
+| [slop-scan](https://github.com/Dodai0419/slop-scan) | Live page in a browser | Every slop tell circled in red pen on a screenshot, with the fix |
+| [slop-lock](https://github.com/Dodai0419/slop-lock) | English drafts | AI tells in a draft, then proof the rewrite kept every number, citation and link |
+
+All tools, one install pattern: [github.com/Dodai0419](https://github.com/Dodai0419)
